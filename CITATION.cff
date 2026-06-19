@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated project or publication."
+title: "OpenXLogic: Autonomous Pick-and-Place"
+authors:
+  - family-names: "Abdullah"
+    given-names: "Mohamed H."
+    orcid: "https://orcid.org/0009-0006-9253-5994"
+  - family-names: "Philip"
+    given-names: "Samuel"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Mo-Abdullah/OpenX-4DOF-VisionGuided-Manipulator"

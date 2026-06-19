@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.m~
+
+# ROS 2 / colcon
+build/
+install/
+log/
+.colcon/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local generated outputs
+outputs/
+runs/
