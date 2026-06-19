@@ -21,15 +21,27 @@ The main hardware task is a block-stacking sequence with the order:
 green -> yellow -> blue -> red
 ```
 
-## Visual Summary
+## Graphical Abstract
+
+The graphical abstract summarizes the complete OpenXLogic workflow: task objective, sensing and perception, MATLAB planning and control, execution on the OpenManipulator-X arm, validation results, and the main technologies used in the project.
+
+<p align="center">
+  <img src="media/images/graphical_abstract.png" alt="OpenXLogic graphical abstract" width="950">
+</p>
+
+## System Architecture
+
+The system architecture shows the three-level implementation used in the project. The high-level MATLAB orchestrator performs target selection, coordinate transformation, inverse kinematics, trajectory planning, gripper control, and stack management. The middle level handles RGB-D perception through LAB color segmentation and YOLOv8 detection nodes, while the low level contains the OAK-D camera and OpenManipulator-X hardware.
+
+<p align="center">
+  <img src="media/images/system_architecture.png" alt="OpenXLogic system architecture" width="950">
+</p>
+
+## Hardware and Results
 
 <table>
   <tr>
     <td align="center" width="50%"><img src="media/images/hardware_setup.jpeg" alt="OpenManipulator-X hardware setup"><br><sub>OpenManipulator-X and OAK-D hardware setup</sub></td>
-    <td align="center" width="50%"><img src="media/images/openx_concept_1.png" alt="OpenXLogic concept render"><br><sub>OpenXLogic concept view</sub></td>
-  </tr>
-  <tr>
-    <td align="center" width="50%"><img src="media/images/openx_concept_2.png" alt="OpenXLogic alternate concept render"><br><sub>Vision-guided pick-and-place concept</sub></td>
     <td align="center" width="50%"><img src="media/gifs/successful_pick_replacement.gif" alt="Successful pick replacement demo"><br><sub>Successful pick-and-place preview</sub></td>
   </tr>
   <tr>
