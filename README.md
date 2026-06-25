@@ -2,7 +2,7 @@
 
 Vision-guided pick-and-place implementation for the ROBOTIS OpenManipulator-X platform using ROS 2, an OAK-D RGB-D camera, Python perception nodes, and MATLAB motion control.
 
-This repository contains the practical code for **OpenXLogic**, an autonomous tabletop manipulation system developed for Robotics Systems - MTR 550 at the American University of Sharjah, Spring 2026. The system detects colored blocks or common objects, estimates their 3D positions from RGB-D point-cloud data, transforms detections into the robot base frame, and executes a real-hardware stacking routine.
+This repository contains the practical code for **OpenXLogic**, an autonomous tabletop manipulation system was developed. The system detects colored blocks or common objects, estimates their 3D positions from RGB-D point-cloud data, transforms detections into the robot base frame, and executes a real-hardware stacking routine.
 
 ## System Overview
 
